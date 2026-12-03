@@ -3,8 +3,13 @@
 Homebrew formulae for mkasa's tools.
 
 ```
+brew tap mkasa/tap
+brew trust mkasa/tap
 brew install mkasa/tap/imgcat3
 ```
+
+Recent Homebrew refuses to load formulae from a third-party tap until you
+trust it, so run `brew trust mkasa/tap` once before the first install.
 
 | Formula | Description |
 |---|---|
