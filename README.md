@@ -14,5 +14,6 @@ trust it, so run `brew trust mkasa/tap` once before the first install.
 | Formula | Description |
 |---|---|
 | [imgcat3](https://github.com/mkasa/imgcat3) | Display images in the terminal (kitty graphics, iTerm2, sixel; tmux-friendly) |
+| [tdf](https://github.com/mkasa/tdf) | Terminal-based PDF viewer (fork of itsjunetime/tdf; install as `mkasa/tap/tdf`, since homebrew-core has the upstream `tdf`) |
 
-The formulae install prebuilt static binaries from each project's GitHub Releases.
+The formulae install prebuilt binaries from each project's GitHub Releases.
