@@ -5,23 +5,23 @@ class Imgcat3 < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.0/imgcat3-darwin-arm64"
-      sha256 "d9c01ee16d3f0bd68f50c4ed27d3cba58e57538a958f0bff4bb49ba25c50cd09"
+      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.1/imgcat3-darwin-arm64"
+      sha256 "082cf6c15b9dc8441757c6db509838b824d10ff33412bf43df73d9e121b5a449"
     end
     on_intel do
-      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.0/imgcat3-darwin-amd64"
-      sha256 "9431cfd033175239ed50e08e3d2657a0234b343ec59dac64063304d9ffcfd526"
+      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.1/imgcat3-darwin-amd64"
+      sha256 "e466c4921b2329d184b1d2992831f3197b20312d302a71a89aab183c3f35ab93"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.0/imgcat3-linux-arm64"
-      sha256 "5652fa840bedced0555e900f14230c6b77622dca16d1f3862e2761ae5583fb7a"
+      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.1/imgcat3-linux-arm64"
+      sha256 "44fdb06c0e372b9155e61bfa16a726f83d70dc4d62cd203f4d80a9ca057da230"
     end
     on_intel do
-      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.0/imgcat3-linux-amd64"
-      sha256 "cb9ceab2bdafbfb3ecaac4b4920c5594f61cfa2a6fd7de0a9da0491d7c674190"
+      url "https://github.com/mkasa/imgcat3/releases/download/v0.4.1/imgcat3-linux-amd64"
+      sha256 "4573888e41c0cd45a31ca879df1ded4f7c4e5c6d81dd8887d677fea82db67b1d"
     end
   end
 
