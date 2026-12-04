@@ -1,6 +1,6 @@
 class Tuippt < Formula
   desc "View, edit and present PowerPoint .pptx files in a Kitty-graphics terminal"
-  homepage "https://github.com/mkasa/tuippt"
+  homepage "https://github.com/mkasa/homebrew-tap"
   version "0.1.1"
   license "MIT"
 
