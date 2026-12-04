@@ -1,6 +1,6 @@
 class Tmv < Formula
   desc "GitHub-flavored Markdown viewer for Kitty-graphics terminals"
-  homepage "https://github.com/mkasa/tmv"
+  homepage "https://github.com/mkasa/homebrew-tap"
   version "0.3.1"
   license "MIT"
 
