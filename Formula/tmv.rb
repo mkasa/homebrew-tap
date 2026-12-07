@@ -1,28 +1,28 @@
 class Tmv < Formula
   desc "GitHub-flavored Markdown viewer for Kitty-graphics terminals"
   homepage "https://github.com/mkasa/homebrew-tap"
-  version "0.3.1"
+  version "0.3.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.1/tmv-darwin-arm64.tar.gz"
-      sha256 "18413ea9aa27c7c2f09f07b7292107f741d97863f89f6fe4684fa75e090a0934"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.2/tmv-darwin-arm64.tar.gz"
+      sha256 "6829dc010d2dd6539a57aff979fa8c0c66eaab03e1a4e53f88b8a28ca542c0c8"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.1/tmv-darwin-amd64.tar.gz"
-      sha256 "8a136cea94499dd3753d8c8ea842936c2c920437330ad6c461e19a83d788558e"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.2/tmv-darwin-amd64.tar.gz"
+      sha256 "eaf4a3977fe661ac2cc760f169db1f80ceb339a6bd034f3389e510bc2a6a90bb"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.1/tmv-linux-arm64.tar.gz"
-      sha256 "cb7c01715e027c34c2aadd39d171e6ff05053c3c9981252c47856f04a8074cfa"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.2/tmv-linux-arm64.tar.gz"
+      sha256 "8c2a69b2357971689dbf11b5137e20824195a83de833ab8cb9ca7adced0e8090"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.1/tmv-linux-amd64.tar.gz"
-      sha256 "4a89a620fc86ab20c49d8cbe4a8170e21542db87473c8e04dda3f871e1f35fa0"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tmv-v0.3.2/tmv-linux-amd64.tar.gz"
+      sha256 "6f1970c8064e96f41f4d60fcd507f9e05a62616b7c4470bedccd0059ae631f99"
     end
   end
 
