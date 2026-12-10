@@ -1,28 +1,28 @@
 class Tuiword < Formula
   desc "MS-Word-compatible word processor for the terminal (Kitty graphics)"
   homepage "https://github.com/mkasa/homebrew-tap"
-  version "0.2.1"
+  version "0.2.2"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.1/tuiword-darwin-arm64.tar.gz"
-      sha256 "d2d8a3cc6fa708075da5b65971b1fe1eb6d68a779fd22e8e7032af55221d1d55"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.2/tuiword-darwin-arm64.tar.gz"
+      sha256 "38f10200d2add4a65c38855541476302af36cf660901bd1dde3d6dbf837769cc"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.1/tuiword-darwin-amd64.tar.gz"
-      sha256 "d1941a5e2a4462b110177bc37d808cb9b213b6c8bd176430d8ced22df606b126"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.2/tuiword-darwin-amd64.tar.gz"
+      sha256 "c49af0d6d63c741ac4e94e4ba64ef5cb3ab8a07f77bab0e4d4740d7ec94516df"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.1/tuiword-linux-arm64.tar.gz"
-      sha256 "64897b6ef1df113ec7f2919867886115f86f915b4fd27dde556d69769fe15da1"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.2/tuiword-linux-arm64.tar.gz"
+      sha256 "dae7f81017835c02d85afeddb706fa24217148d6a35ee80a8bac7dc809909f70"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.1/tuiword-linux-amd64.tar.gz"
-      sha256 "98e91bfa3ffd3d7bb04dd9e2c8e46f97063b8c673ea8c6012679469969a0d238"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuiword-v0.2.2/tuiword-linux-amd64.tar.gz"
+      sha256 "5a06fc35a7506d20260000222c1a2925db6356c36451d22e29d2b2cd49cf6339"
     end
   end
 
