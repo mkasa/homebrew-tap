@@ -1,19 +1,19 @@
 class Brow6el < Formula
   desc "Terminal web browser with Sixel/Kitty graphics, built on CEF"
   homepage "https://github.com/mkasa/brow6el"
-  version "0.4.2"
+  version "0.4.3"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/brow6el/releases/download/v0.4.2/brow6el-darwin-arm64.tar.gz"
-      sha256 "fa8744f1f73d06becb75915cebf58b8ac68c901541356611b912ff0158e0afbb"
+      url "https://github.com/mkasa/brow6el/releases/download/v0.4.3/brow6el-darwin-arm64.tar.gz"
+      sha256 "5367787c3189209eb68e34792ef93b9868df381e696f2540bbbdafa4fff5f151"
     end
     on_intel do
-      url "https://github.com/mkasa/brow6el/releases/download/v0.4.2/brow6el-darwin-amd64.tar.gz"
-      sha256 "ba7b1ad32e3ea8f5dfea65a940c2b452cd894c38e9303435c21e74d7a0bad315"
+      url "https://github.com/mkasa/brow6el/releases/download/v0.4.3/brow6el-darwin-amd64.tar.gz"
+      sha256 "15d1d95d3142e6d4cad7b6e37dc36bc21e99f28afff82aa2e0e5b68d54c3861c"
     end
   end
 
@@ -38,5 +38,6 @@ class Brow6el < Formula
 
   test do
     assert_match version.to_s, shell_output("#{bin}/brow6el --version")
+    assert_match "usage: brow6el-open", shell_output("#{bin}/brow6el-open --help 2>&1", 2)
   end
 end
