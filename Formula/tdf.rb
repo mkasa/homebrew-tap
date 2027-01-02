@@ -5,12 +5,12 @@ class Tdf < Formula
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/tdf/releases/download/v0.6.1/tdf-aarch64-apple-darwin"
-      sha256 "4d3cd7d6de5a2db44907a6e856d9914702e41c90f50c30c245370a263bbd8fa3"
+      url "https://github.com/mkasa/tdf/releases/download/v0.7.0/tdf-aarch64-apple-darwin"
+      sha256 "5e7ebeed34a5959f297f6889e293c7f3a1f9aa273708d855f3fa1006f0a36299"
     end
     on_intel do
-      url "https://github.com/mkasa/tdf/releases/download/v0.6.1/tdf-x86_64-apple-darwin"
-      sha256 "c6e7e0e602ad6edcce256632d9adb137176ed25188e17956852e5e7cd71935df"
+      url "https://github.com/mkasa/tdf/releases/download/v0.7.0/tdf-x86_64-apple-darwin"
+      sha256 "410b632f1f30ba4faa1331b0ab2a349d71db8dd9089c36ddef3f1496acddffc1"
     end
   end
 
@@ -18,12 +18,12 @@ class Tdf < Formula
   # libfontconfig.
   on_linux do
     on_arm do
-      url "https://github.com/mkasa/tdf/releases/download/v0.6.1/tdf-aarch64-unknown-linux-gnu"
-      sha256 "0f5e3cdc9eef39993e738205ef78f36d8f61fab7f37f77dc4289d36fee6c8245"
+      url "https://github.com/mkasa/tdf/releases/download/v0.7.0/tdf-aarch64-unknown-linux-gnu"
+      sha256 "ec824bbca0948cc9a506160a5eaa781c599fba192d3364c59549e734121cbb7f"
     end
     on_intel do
-      url "https://github.com/mkasa/tdf/releases/download/v0.6.1/tdf-x86_64-unknown-linux-gnu"
-      sha256 "a048667001e269aa12e939a9ec2bc607c3841487e8f60f3bb1eaedde701cac6e"
+      url "https://github.com/mkasa/tdf/releases/download/v0.7.0/tdf-x86_64-unknown-linux-gnu"
+      sha256 "1257e64c2fc528f6092891f0b36a025c680183a873a43a946c5afcbda1b51f7e"
     end
   end
 
