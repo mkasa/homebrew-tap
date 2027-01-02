@@ -1,28 +1,28 @@
 class Tuixel < Formula
   desc "Ultrafast TUI spreadsheet viewer (xlsx/csv/tsv) with Kitty graphics grid overlay"
   homepage "https://github.com/mkasa/homebrew-tap"
-  version "0.4.5"
+  version "0.5.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.4.5/tuixel-darwin-arm64.tar.gz"
-      sha256 "9e170c87d6875b624e9e8872d30b46978b7813e4cac4c09d45f0c4e76b7357e2"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.5.0/tuixel-darwin-arm64.tar.gz"
+      sha256 "5f8382a17bff3e38ad301289fc86ac26c2cdbb4092d965e2b9d04645032df63b"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.4.5/tuixel-darwin-amd64.tar.gz"
-      sha256 "49672d311f7ff048c84f84ad156397a2788cce700ad99cb50a95316b8034b4ca"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.5.0/tuixel-darwin-amd64.tar.gz"
+      sha256 "308d31e21beca855e135942b41653fa617ee0cefb02ed4172c96a3bf1491ebe6"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.4.5/tuixel-linux-arm64.tar.gz"
-      sha256 "4c2a1e6bf3216bf901842bc4d35ef31c605e0755a13440e192ec6d9cc1482b55"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.5.0/tuixel-linux-arm64.tar.gz"
+      sha256 "e598a6fb5e812aeee48f8789ce04fb9dd02eef32162fc43360b86bb51c546698"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.4.5/tuixel-linux-amd64.tar.gz"
-      sha256 "07e0ec6b865ba4b04e1d11030a9bcc687acecd4dd7e718b285e05658d23fa6e3"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuixel-v0.5.0/tuixel-linux-amd64.tar.gz"
+      sha256 "f549f9cb8145f425088c56912f2d1639be3ac0632bdd7f35bc72e1894565bf55"
     end
   end
 
