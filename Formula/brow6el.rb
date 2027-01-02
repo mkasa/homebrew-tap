@@ -1,19 +1,19 @@
 class Brow6el < Formula
   desc "Terminal web browser with Sixel/Kitty graphics, built on CEF"
   homepage "https://github.com/mkasa/brow6el"
-  version "0.4.3"
+  version "0.5.0"
   license "MIT"
 
   depends_on :macos
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/brow6el/releases/download/v0.4.3/brow6el-darwin-arm64.tar.gz"
-      sha256 "5367787c3189209eb68e34792ef93b9868df381e696f2540bbbdafa4fff5f151"
+      url "https://github.com/mkasa/brow6el/releases/download/v0.5.0/brow6el-darwin-arm64.tar.gz"
+      sha256 "d684b864da6ce15c371e3b8e303823d8ba6be8a83684d372038108459dbe3516"
     end
     on_intel do
-      url "https://github.com/mkasa/brow6el/releases/download/v0.4.3/brow6el-darwin-amd64.tar.gz"
-      sha256 "15d1d95d3142e6d4cad7b6e37dc36bc21e99f28afff82aa2e0e5b68d54c3861c"
+      url "https://github.com/mkasa/brow6el/releases/download/v0.5.0/brow6el-darwin-amd64.tar.gz"
+      sha256 "987a5a008a5cafdac61ae953223885db47493fe0f8fc4ded0bae2d143e19a481"
     end
   end
 
