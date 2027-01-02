@@ -1,28 +1,28 @@
 class Tuippt < Formula
   desc "View, edit and present PowerPoint .pptx files in a Kitty-graphics terminal"
   homepage "https://github.com/mkasa/homebrew-tap"
-  version "0.1.1"
+  version "0.2.0"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.1.1/tuippt-darwin-arm64.tar.gz"
-      sha256 "685fd95d5792fa6b61f603ad6e7e3d5b9ba20057f48fa71ef49da235c092ee53"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.2.0/tuippt-darwin-arm64.tar.gz"
+      sha256 "a2a4e0a3f76f05f5d52a6fce86d5f8f85518005558cf449e7a9f6d3a0eb87842"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.1.1/tuippt-darwin-amd64.tar.gz"
-      sha256 "2c5b0465d6b1e6fa27d039b8e3b6640120c7cdf445aca96e028173ebd0f14c16"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.2.0/tuippt-darwin-amd64.tar.gz"
+      sha256 "e1e07c227e7f0036c7ef022a478880d869a48d7685435e89eb90a6b594309b8e"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.1.1/tuippt-linux-arm64.tar.gz"
-      sha256 "4afbc1183a3292771199ff7611b46e302436b593b6f89c1546f70b8056d75d47"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.2.0/tuippt-linux-arm64.tar.gz"
+      sha256 "44d84adbcdde78f47acac96d189e7e78fe0ff5f2391accf82cab05240cc38bae"
     end
     on_intel do
-      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.1.1/tuippt-linux-amd64.tar.gz"
-      sha256 "0b09b510116ae6077c804ae6004557fe6c85f87835860beb66255a4bea3e1de4"
+      url "https://github.com/mkasa/homebrew-tap/releases/download/tuippt-v0.2.0/tuippt-linux-amd64.tar.gz"
+      sha256 "089606d1182a0e735fda43deb88c4e06c2910a138d313438e475bbe202ff8fde"
     end
   end
 
